@@ -46,8 +46,8 @@ testdata = data.frame(week=c(1:52, 1:53, 1:52),
 resampled = resample_incidence(testdata, "week", "year", "week", smoothing=runmed, k=3)
 
 library(tidyverse)
-ggplot(testdata, aes(x=week, y=n)) \%>\%
-  geom_line(color="blue") \%>\%
-  geom_line(color="red", data=resampled)
+ggplot(testdata, aes(x=week, y=n)) +
+  geom_line(color="blue") +
+  geom_line(color="red", data=resampled) +
   facet_wrap(vars(year))
 }

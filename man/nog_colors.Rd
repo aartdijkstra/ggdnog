@@ -5,7 +5,7 @@
 \alias{nog_colors}
 \title{Colors used in the NOG coloring scheme.}
 \format{
-An object of class \code{character} of length 5.
+An object of class \code{character} of length 11.
 }
 \usage{
 nog_colors

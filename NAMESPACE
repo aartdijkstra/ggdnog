@@ -4,14 +4,25 @@ export(describe)
 export(dir_maps)
 export(freq.table)
 export(printf)
+export(resample_incidence)
 export(scale_axis)
 export(scale_value)
 import(ggplot2)
 import(lubridate)
 import(stats)
+importFrom(dplyr,
+  arrange,
+  bind_rows,
+  group_by,
+  group_keys,
+  group_rows,
+  select
+)
 importFrom(stats,chisq.test)
-importFrom(stringr,str_detect)
-importFrom(stringr,str_extract)
-importFrom(stringr,str_locate)
-importFrom(stringr,str_sub)
+importFrom(stringr,
+  str_detect,
+  str_extract,
+  str_locate,
+  str_sub
+)
 importFrom(tibble,as_tibble)

@@ -35,5 +35,5 @@ ggplot(dataset) +
 
 }
 \seealso{
-\code{\link[=scale_value]{scale_value()}}, \code{\link[=sec_axis]{sec_axis()}}
+\code{\link[=scale_value]{scale_value()}}, \code{\link[ggplot2:sec_axis]{sec_axis()}}
 }
